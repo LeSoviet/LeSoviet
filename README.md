@@ -4,7 +4,7 @@
 
 Vicente López, Buenos Aires, Argentina · [LinkedIn](https://linkedin.com/in/daniel-khadour) · [daniel.w8@outlook.com](mailto:daniel.w8@outlook.com)
 
-I build client software at **AutarkIA** and keep it running in production. I'm at my best with inherited systems: stabilizing them, documenting them and making them deployable.
+I'm a self-taught developer. I'm into system design, offline-first architecture and LLM integration, and I keep studying all three.
 
 **Open to** Forward Deployed / Solutions Engineer, Full-Stack and Backend roles. Remote worldwide, or hybrid in Buenos Aires.
 
