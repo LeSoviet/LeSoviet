@@ -1,1 +1,1 @@
-[![MTV Rewind: vote the matchup](https://mtvrewind.pages.dev/api/card.svg?h=2027010108&v=2)](https://mtvrewind.pages.dev/api/card)
+[![MTV Rewind: vote the matchup](https://mtvrewind.pages.dev/api/card.svg?h=2027010116&v=2)](https://mtvrewind.pages.dev/api/card)
